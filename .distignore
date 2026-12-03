@@ -20,3 +20,5 @@ package-lock.json
 playwright.config.js
 test-results
 playwright-report
+README.md
+.wordpress-org
