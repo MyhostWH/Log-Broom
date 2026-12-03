@@ -77,7 +77,7 @@ Yes. It cleans the current site. The network-wide tables of Wordfence, Solid Sec
 
 = Does it send any data anywhere? =
 
-No. See the Privacy section.
+No. Log Broom makes no external requests and collects no data.
 
 == Screenshots ==
 
@@ -85,10 +85,6 @@ No. See the Privacy section.
 2. The backup confirmation dialog shown before any deletion.
 3. Cleaning in progress.
 4. The success message after cleaning.
-
-== Privacy ==
-
-Log Broom does not collect, store or send any personal data, makes no external requests, and loads no assets from other servers. It stores only its own settings, the time and number of entries of the last cleaning run, and small internal values used while an automatic cleaning run is in progress (the names of the database tables waiting to be optimized and the running total of entries removed), and, if the last automatic run hit database errors, the error messages, the sources they came from and the number of retries so far, and the names of the tables you optimized in the last 10 minutes with the time of each, in your site's options table (on multisite, the optimize times are kept in the network's options). None of this is personal data, and all of it is removed when you delete the plugin.
 
 == Changelog ==
 
